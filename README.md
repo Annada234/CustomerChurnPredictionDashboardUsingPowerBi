@@ -70,7 +70,8 @@ The dataset contains customer-related information such as:
 
 ## 📷 Dashboard Preview
 
-![alt text](<Screenshot 2026-04-19 165704.png>)
+<img width="1285" height="729" alt="Customer Churn Dashboard" src="https://github.com/user-attachments/assets/5485371e-09c9-4839-8d0c-dc56d56dbf35" />
+
 
 ---
 
